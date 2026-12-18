@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navmi Hotel - Pure Veg | Talegaon Dabhade</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <button id="brandHomeBtn" class="brand-logo" type="button" title="Back to Landing">🌿</button>
+      <div>
+        <div class="brand-title-row">
+          <h1>Navmi Hotel - Pure Veg</h1>
+          <span class="veg-pill">100% Pure Veg</span>
+        </div>
+        <p class="subtitle">Talegaon Dabhade • Walk-In Dining • No Table Booking Needed</p>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="mode-switch">
+        <button id="showLandingBtn" class="mode-btn active" type="button">Landing</button>
+        <button id="showAppBtn" class="mode-btn" type="button">Order & Ops</button>
+      </div>
+
+      <label class="session-pill" for="tableSelect">
+        <span>Dining Spot</span>
+        <select id="tableSelect"></select>
+      </label>
+
+      <div class="role-tabs" id="roleTabs" role="tablist" aria-label="Switch prototype view">
+        <button class="role-btn active" data-role="customer" role="tab">Guest Menu</button>
+        <button class="role-btn" data-role="manager" role="tab">Manager</button>
+        <button class="role-btn" data-role="kitchen" role="tab">Kitchen</button>
+        <button class="role-btn" data-role="waiter" role="tab">Waiter</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- LANDING SECTION -->
+    <section id="landingSection" class="landing-section-wrap">
+      <div class="hero">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="live-chip"><span class="pulse-dot"></span>Open Now • Walk-In Only</div>
+            <h2>Comforting Pure-Veg Dining,<br />Without the Wait</h2>
+            <p class="hero-sub">
+              Walk in, pick your seat, and order right from your phone. No table booking, no advance deposit—just fresh Maharashtrian & North Indian classics made hot.
+            </p>
+            <div class="hero-actions">
+              <button id="heroOrderBtn" class="btn btn-primary btn-lg" type="button">Start Ordering (QR Menu)</button>
+              <a href="tel:+919011969003" class="btn btn-outline btn-lg">Call 090119 69003</a>
+            </div>
+            <div class="hero-meta">
+              <span>Mon–Sun: 8:00 AM – 11:00 PM</span>
+              <span>•</span>
+              <span>Vishal Sagar Complex, Talegaon Dabhade</span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1000&q=80"
+              alt="Indian pure vegetarian thali and dishes at Navmi Hotel"
+              loading="eager"
+            />
+            <div class="floating-card">
+              <strong>Multi-Round QR Sessions</strong>
+              <span>Order starters now, desserts later • One final bill</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section">
+        <div class="section-center">
+          <h2>Simple 3-Step Walk-In Experience</h2>
+          <p class="muted">Designed to feel effortless for first-time visitors and families.</p>
+        </div>
+        <div class="grid-three">
+          <div class="card step-card">
+            <div class="step-num">1</div>
+            <h3>Pick Your Dishes</h3>
+            <p class="muted">Browse photos of our pure-veg menu and order in as many rounds as you want.</p>
+          </div>
+          <div class="card step-card">
+            <div class="step-num">2</div>
+            <h3>Quick Manager Approval</h3>
+            <p class="muted">Your order is verified right away before entering the kitchen queue with an ETA.</p>
+          </div>
+          <div class="card step-card">
+            <div class="step-num">3</div>
+            <h3>Track & Pay Together</h3>
+            <p class="muted">Follow live kitchen-to-table updates and settle one consolidated bill.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section alt-bg">
+        <div class="section-center">
+          <h2>Guest Favorites</h2>
+          <p class="muted">Freshly prepared every day at Navmi Hotel - Pure Veg.</p>
+        </div>
+        <div class="grid-three">
+          <article class="card dish-card photo-card">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80" alt="Navmi Special Thali" />
+            <div class="dish-body">
+              <h4><span class="veg-dot"></span>Navmi Special Thali</h4>
+              <p class="muted">2 sabzis, dal, rice, rotis, sweet & papad — a complete wholesome meal.</p>
+              <div class="menu-footer mt-12">
+                <span class="price">₹260.00</span>
+                <button class="btn btn-primary btn-sm" type="button" onclick="jumpToMenu('Pure Veg Mains')">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card dish-card photo-card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" alt="Misal Pav" />
+            <div class="dish-body">
+              <h4><span class="veg-dot"></span>Misal Pav</h4>
+              <p class="muted">Spicy sprouted lentil curry served with crunchy farsan & soft pav.</p>
+              <div class="menu-footer mt-12">
+                <span class="price">₹130.00</span>
+                <button class="btn btn-primary btn-sm" type="button" onclick="jumpToMenu('Breakfast & Tea')">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card dish-card photo-card">
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80" alt="Paneer Butter Masala" />
+            <div class="dish-body">
+              <h4><span class="veg-dot"></span>Paneer Butter Masala</h4>
+              <p class="muted">Velvety tomato-cashew gravy paired with warm butter naan.</p>
+              <div class="menu-footer mt-12">
+                <span class="price">₹310.00</span>
+                <button class="btn btn-primary btn-sm" type="button" onclick="jumpToMenu('Pure Veg Mains')">Order Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="landing-section">
+        <div class="grid-two">
+          <div class="card">
+            <h3>Visit Navmi Hotel - Pure Veg</h3>
+            <p class="muted">
+              Vishal Sagar Complex, Talegaon Dabhade Rd,<br />
+              Tukaram Nagar, Talegaon Dabhade,<br />
+              Maharashtra 410506
+            </p>
+            <p class="mt-12"><strong>Hours:</strong> Monday – Sunday, 8:00 AM – 11:00 PM</p>
+            <p><strong>Phone:</strong> <a href="tel:+919011969003" class="text-link">090119 69003</a></p>
+            <div class="hero-actions mt-12" style="justify-content:flex-start;">
+              <a href="https://www.google.com/maps/place/Navmi+Hotel+-+Pure+Veg/@18.7188947,73.6805363,118m/data=!3m1!1e3!4m6!3m5!1s0x3bc2b1be580b7009:0x37ac2abdc595a46e!8m2!3d18.7188588!4d73.6810165" target="_blank" rel="noopener" class="btn btn-outline">Open in Google Maps</a>
+              <button class="btn btn-primary" type="button" onclick="jumpToMenu('All')">Go to QR Ordering</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Staff & Demo Access</h3>
+            <p class="muted">Jump straight into any role view with shared session state:</p>
+            <div class="staff-links mt-12">
+              <button class="btn btn-outline" type="button" onclick="jumpToRole('customer')">Guest QR Menu</button>
+              <button class="btn btn-outline" type="button" onclick="jumpToRole('manager')">Manager Dashboard</button>
+              <button class="btn btn-outline" type="button" onclick="jumpToRole('kitchen')">Kitchen Display (KDS)</button>
+              <button class="btn btn-outline" type="button" onclick="jumpToRole('waiter')">Waiter Delivery View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDERING & OPERATIONS SECTION -->
+    <section id="appSection" class="container">
+      <div id="toastArea" class="toast-area" aria-live="polite"></div>
+
+      <!-- CUSTOMER VIEW -->
+      <section id="view-customer" class="role-view active">
+        <div class="welcome-banner">
+          <div>
+            <div class="live-chip"><span class="pulse-dot"></span>Live Multi-Round Session</div>
+            <h2>Welcome — Simple QR Ordering</h2>
+            <p class="muted">
+              Vishal Sagar Complex, Talegaon Dabhade Rd • Call <strong>090119 69003</strong>
+            </p>
+          </div>
+          <div class="steps-strip">
+            <div class="step"><span>1</span> Pick dishes</div>
+            <div class="step"><span>2</span> Manager confirms</div>
+            <div class="step"><span>3</span> Track & pay together</div>
+          </div>
+        </div>
+
+        <div class="grid-customer">
+          <div>
+            <div class="section-header">
+              <div>
+                <h3>Pure Veg Menu</h3>
+                <p class="muted">Add items in as many rounds as you like during your visit.</p>
+              </div>
+              <div class="category-pills" id="categoryPills"></div>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+          </div>
+
+          <aside class="sidebar-card">
+            <div class="card">
+              <div class="card-head-row">
+                <h3>Current Round Cart</h3>
+                <button id="clearCartBtn" class="link-btn" type="button">Clear</button>
+              </div>
+              <div id="cartItems" class="cart-list"></div>
+              <div class="cart-summary">
+                <div class="row"><span>Round Subtotal</span><strong id="cartSubtotal">₹0.00</strong></div>
+                <button id="placeOrderBtn" class="btn btn-primary full" disabled>Send Order for Approval</button>
+                <p class="hint">No advance deposit required. Manager verifies before kitchen prep.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Live Order Status</h3>
+              <div id="customerOrders" class="order-tracker-list"></div>
+            </div>
+
+            <div class="card">
+              <h3>Consolidated Visit Bill</h3>
+              <div id="sessionBillSummary" class="bill-summary"></div>
+              <div class="bill-actions">
+                <button id="payPartialBtn" class="btn btn-outline" type="button">Pay ₹500</button>
+                <button id="payFullBtn" class="btn btn-success" type="button">Settle Balance</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- MANAGER VIEW -->
+      <section id="view-manager" class="role-view">
+        <div class="stats-row" id="managerStats"></div>
+        <div class="grid-two">
+          <div class="card">
+            <h2>Pending Approval</h2>
+            <p class="muted">Approve orders to route them to the kitchen, or reject with a note.</p>
+            <div id="managerPendingList" class="stack-list"></div>
+          </div>
+          <div class="card">
+            <h2>Menu Availability</h2>
+            <p class="muted">Toggle items in or out of stock for guests.</p>
+            <div id="managerMenuList" class="stack-list"></div>
+          </div>
+        </div>
+        <div class="card mt-20">
+          <h2>All Active Session Orders</h2>
+          <div id="managerAllOrders" class="table-wrap"></div>
+        </div>
+      </section>
+
+      <!-- KITCHEN VIEW -->
+      <section id="view-kitchen" class="role-view">
+        <div class="section-header">
+          <div>
+            <h2>Kitchen Display Queue</h2>
+            <p class="muted">Accept confirmed orders with an ETA, mark progress, or cancel out-of-stock items.</p>
+          </div>
+        </div>
+        <div class="grid-three">
+          <div class="card lane">
+            <h3>Confirmed</h3>
+            <div id="kitchenConfirmed" class="stack-list"></div>
+          </div>
+          <div class="card lane">
+            <h3>Accepted / Preparing</h3>
+            <div id="kitchenActive" class="stack-list"></div>
+          </div>
+          <div class="card lane">
+            <h3>Ready for Serving</h3>
+            <div id="kitchenReady" class="stack-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WAITER VIEW -->
+      <section id="view-waiter" class="role-view">
+        <div class="grid-two">
+          <div class="card">
+            <h2>Ready for Delivery</h2>
+            <p class="muted">Deliver completed pure-veg orders to the table or room.</p>
+            <div id="waiterReadyList" class="stack-list"></div>
+          </div>
+          <div class="card">
+            <h2>Served Orders</h2>
+            <div id="waiterDeliveredList" class="stack-list"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <p>© 2026 Navmi Hotel - Pure Veg • Talegaon Dabhade • 100% Pure Vegetarian</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
